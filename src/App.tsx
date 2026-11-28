@@ -120,7 +120,7 @@ export default function App() {
           <button
             onClick={handleToggleMusic}
             title={musicMuted ? "Activer la musique" : "Couper la musique"}
-            className={`p-2.5 rounded-2xl border transition-all ${musicMuted ? 'bg-slate-800 text-slate-500 border-slate-700' : 'bg-indigo-500/20 text-indigo-400 border-indigo-500/30 hover:bg-indigo-500/30'}`}
+            className={`p-2.5 rounded-2xl border transition-all ${musicMuted ? 'bg-slate-800 text-slate-400 border-slate-700' : 'bg-indigo-500/20 text-indigo-400 border-indigo-500/30 hover:bg-indigo-500/30'}`}
           >
             <Music className="w-5 h-5" />
           </button>
@@ -129,7 +129,7 @@ export default function App() {
           <button
             onClick={handleToggleFx}
             title={fxMuted ? "Activer les bruitages" : "Couper les bruitages"}
-            className={`p-2.5 rounded-2xl border transition-all ${fxMuted ? 'bg-slate-800 text-slate-500 border-slate-700' : 'bg-emerald-500/20 text-emerald-400 border-emerald-500/30 hover:bg-emerald-500/30'}`}
+            className={`p-2.5 rounded-2xl border transition-all ${fxMuted ? 'bg-slate-800 text-slate-400 border-slate-700' : 'bg-emerald-500/20 text-emerald-400 border-emerald-500/30 hover:bg-emerald-500/30'}`}
           >
             {fxMuted ? <VolumeX className="w-5 h-5" /> : <Volume2 className="w-5 h-5" />}
           </button>
@@ -202,7 +202,7 @@ export default function App() {
       </section>
 
       {/* --- PIED DE PAGE --- */}
-      <footer className="relative z-10 w-full max-w-7xl mx-auto px-4 py-6 text-center text-xs text-slate-500 border-t border-slate-900 flex flex-col sm:flex-row justify-between items-center gap-4">
+      <footer className="relative z-10 w-full max-w-7xl mx-auto px-4 py-6 text-center text-xs text-slate-400 border-t border-slate-900 flex flex-col sm:flex-row justify-between items-center gap-4">
         <p className="font-semibold tracking-wider text-slate-400">
           Créateur de l'app : <span className="text-emerald-400 font-extrabold">Hylst - Geoffroy avec l'aide d'une IA</span>
         </p>

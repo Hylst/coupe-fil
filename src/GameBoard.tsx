@@ -525,9 +525,9 @@ export const GameBoard: React.FC<GameBoardProps> = ({
         {/* Module 1 : Actions & Relancer (Reset le plus fiable) */}
         <div className="bg-slate-900/80 border border-slate-700/80 rounded-3xl p-6 flex flex-col justify-between flex-1 lg:max-w-xs backdrop-blur shadow-xl">
           <div>
-            <h3 className="text-xs uppercase font-black tracking-widest text-slate-400 mb-3 flex items-center gap-2">
+            <h2 className="text-xs uppercase font-black tracking-widest text-slate-400 mb-3 flex items-center gap-2">
               <span>🎮 Progression</span>
-            </h3>
+            </h2>
             <div className="flex items-center gap-3">
               <button
                 onClick={() => { sounds.playClick(); onResetLevel(); }}
@@ -613,7 +613,7 @@ export const GameBoard: React.FC<GameBoardProps> = ({
               );
             })}
             {level.ropes.length === 0 && (
-              <div className="col-span-2 text-center text-xs text-slate-500 py-4 italic">
+              <div className="col-span-2 text-center text-xs text-slate-400 py-4 italic">
                 Toutes cordes tranchées
               </div>
             )}
